@@ -79,6 +79,7 @@ To sort and filter the list interactively, visit the [webpage](https://dbohdan.g
 | JavaScript | [MicroQuickJS](https://github.com/bellard/mquickjs) | C | Tracing | MIT | A interpreter related to QuickJS aimed at embedded systems that fits in 100 kB of ROM and as little as 10 kB of RAM. Supports a subset of JavaScript close to ES5. |
 | JavaScript | [MuJS](https://mujs.com/) | C | Tracing | ISC | Implements JavaScript (ES5). Has a similar C interface to Lua. |
 | JavaScript | [njs](https://nginx.org/en/docs/njs/) | C | None (no collection performed) | BSD-2-Clause | Implements a subset of ES5.1 with some ES6 extensions. |
+| JavaScript | [OneEcma](https://recursiveai.org/oneecma/) | C# | CLR&#39;s GC | MIT OR Apache-2.0 | An interpreter for .NET. Implements ES2026 with Temporal and Intl. Error reports say where a failing value came from. Execution limits, record and replay. |
 | JavaScript | [otto](https://github.com/robertkrimen/otto) | Go | Go&#39;s GC | MIT | Implements ES5 with [some limitations](https://github.com/robertkrimen/otto#caveat-emptor). |
 | JavaScript | [QuickJS](https://bellard.org/quickjs/) | C | Ref. counting + cycle-detecting tracing GC | MIT | A small embedded JavaScript interpreter that implements almost all of ES2023. |
 | JavaScript | [Sobek](https://github.com/grafana/sobek) | Go | Go&#39;s GC | MIT | Implements ECMAScript 5.1+. A fork of Goja. Supports ECMAScript Modules. |
