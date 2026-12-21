@@ -792,6 +792,14 @@ gc = "None (no collection performed)"
 license = "BSD-2-Clause"
 notes = "Implements a subset of ES5.1 with some ES6 extensions."
 
+[OneEcma]
+url = "https://recursiveai.org/oneecma/"
+lang = "JavaScript"
+impl_in = "C#"
+gc = "CLR's GC"
+license = "MIT OR Apache-2.0"
+notes = "An interpreter for .NET. Implements ES2026 with Temporal and Intl. Error reports say where a failing value came from. Execution limits, record and replay."
+
 [ooRexx]
 url = "http://www.oorexx.org/"
 lang = "Rexx"
